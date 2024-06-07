@@ -1,1 +1,1 @@
-Welcome to the LAST wiki!
+Welcome to the LibreSplit wiki!

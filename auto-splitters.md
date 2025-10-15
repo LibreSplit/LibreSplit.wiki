@@ -286,6 +286,8 @@ end
 
 # `gameTime`
 
+### **When using `gameTime`, `isLoading` has to ALWAYS return true**
+
 Function that is used to set the current timer time when `useGameTime` is `true` (`false` by default)
 
 *   The return value of this function should be the current time in milliseconds
@@ -332,7 +334,7 @@ function split()
 end
 
 function isLoading()
-    return current.isLoading
+    return true
 end
 
 function reset()

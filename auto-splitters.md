@@ -176,7 +176,8 @@ end
 
 ### `isLoading`
 
-Pauses the timer whenever true is being returned.
+Marks the timer as "loading"/"paused". When paused, it will start adding time to LT (Loading Time), effectively pausing RTA.
+Only has an effect on RTA/LRT (Load Removed Time). Doesnt affect splitter logic at all.
 
 *   Runs every 1000 / `refreshRate` milliseconds.
 
